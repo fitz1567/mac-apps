@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wavedial Privacy Policy</title>
+  <meta name="description" content="Privacy policy for Wavedial for Mac. Wavedial does not collect your data. Your favorites, folders and song history stay on your Mac.">
+  <style>
+:root { --bg:#f6f7f9; --surface:#fff; --stroke:#e1e4ea; --text:#1b1f2a; --text-2:#545b6b; --accent:#3a1230; --soft:color-mix(in srgb, var(--accent) 10%, var(--surface)); color-scheme: light dark; }
+@media (prefers-color-scheme: dark) { :root { --bg:#0f1218; --surface:#191d26; --stroke:#323949; --text:#f2f5fa; --text-2:#a5afc4; --accent:#e0457b; } }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin:0; background:var(--bg); color:var(--text); font:17px/1.65 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif; }
+main { max-width:720px; margin:0 auto; padding:48px 20px 64px; }
+header { margin-bottom:32px; }
+.brand { display:flex; align-items:center; gap:14px; margin-bottom:18px; text-decoration:none; color:inherit; }
+.brand img { width:56px; height:56px; }
+.brand span { font-weight:700; font-size:20px; }
+h1 { font-size:clamp(30px, 6vw, 40px); line-height:1.15; margin:0 0 8px; }
+.meta { color:var(--text-2); margin:0; }
+.summary { background:var(--soft); border:1px solid var(--stroke); border-radius:18px; padding:20px 22px; margin:0 0 36px; }
+.summary strong { display:block; font-size:19px; margin-bottom:4px; }
+.summary p { margin:0; }
+h2 { font-size:22px; line-height:1.3; margin:40px 0 10px; }
+h3 { font-size:18px; margin:26px 0 6px; }
+ul { padding-left:22px; margin:10px 0; }
+li { margin:6px 0; }
+a { color:var(--accent); text-underline-offset:3px; }
+nav { display:flex; gap:18px; flex-wrap:wrap; margin-top:14px; }
+details { background:var(--surface); border:1px solid var(--stroke); border-radius:14px; padding:12px 16px; margin:10px 0; }
+summary { cursor:pointer; font-weight:600; }
+details p { margin:10px 0 2px; }
+.apps { display:grid; gap:14px; }
+.app { display:flex; gap:16px; align-items:center; background:var(--surface); border:1px solid var(--stroke); border-radius:18px; padding:16px; }
+.app img { width:64px; height:64px; flex:none; }
+.app p { margin:2px 0 0; color:var(--text-2); }
+footer { margin-top:56px; padding-top:20px; border-top:1px solid var(--stroke); color:var(--text-2); font-size:15px; }</style>
+</head>
+<body>
+  <main>
+    <header>
+      <a class="brand" href="./"><img src="icon.png" alt=""><span>Wavedial</span></a>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective November 22, 2026</p>
+      <nav><a href="./">Privacy Policy</a><a href="support.html">Support</a><a href="../">All apps</a></nav>
+    </header>
+    <div class="summary"><strong>The short version: Wavedial does not collect your data.</strong><p>No accounts, ads, analytics or tracking, and none of your work is sent to us. The license and update checks are described below.</p></div>
+    <p>This policy explains how Wavedial (“the app”), a Mac app that plays internet radio stations from the open Radio Browser directory, with search, filters, sorting, mood boards and a map, developed by Kevin Fitzgerald, handles information.</p>
+    <h2>Information we collect</h2>
+    <p>None. Wavedial does not collect, store, sell or share personal information on any server, and it has no analytics, advertising, crash-reporting or tracking tools. To play radio it connects to the services described below: like any radio player, the Radio Browser directory and each station’s own server see your internet address when Wavedial asks them for something.</p>
+    <h2>Information stored on your Mac</h2>
+    <p>To work, the app keeps the following on your Mac:</p>
+    <ul><li>Your library: favorites and their folders, the last 100 stations you played, the song history (up to 5,000 song titles heard on stations), saved smart collections, and the stations hidden on this Mac because their streams didn’t play</li><li>A copy of the station list from the Radio Browser directory, refreshed about once a week, so searching works offline</li><li>Your settings, such as the theme and whether Match songs with Apple Music is on</li><li>Your license key, in your Mac’s Keychain</li></ul>
+    <p>The library is in Wavedial’s Application Support folder and the station list in its Caches folder, both inside its own container in your user Library (under Containers); settings are in Wavedial’s preferences and the license key in your Keychain. None of it is sent to us. Exporting the song history (Pro) writes a CSV file only where you choose. Deleting the app and its container removes the rest.</p>
+    <h2>Stations and the Radio Browser directory</h2>
+    <p>Station names, tags, countries, stream addresses and logo addresses come from Radio Browser (radio-browser.info), a free, open, community-built directory. Wavedial asks one of its servers (all.api.radio-browser.info and the servers it names, such as de1.api.radio-browser.info) for the station list about once a week and when you choose Update Station List, for a search of the whole directory when you ask for one, for your saved stations to check they are still listed, and for a play count when you start a station; when you choose Vote for This Station, it sends that vote. Each request carries the app’s name and a link to this page, and nothing about you.</p>
+    <h2 id="station-removal">How it works and station removal</h2>
+    <p>Wavedial plays each station’s own published stream directly from the station’s server: the address the station lists in the directory (for a rare playlist file, the first address inside it, read from the station’s server). It doesn’t proxy, record, save, re-encode or relay any audio, and nothing passes through our servers. The station’s name, country, logo (loaded from the station’s own address, never copied or re-hosted) and a link to its website are always shown. <strong>Station owners:</strong> right-click your station and choose <strong>Ask to Remove This Station…</strong>, which writes an email to us with the station’s directory ID, or email us. Once we confirm the request, the station is added to the removed-stations list at fitztoppicks.com/mac/wavedial/blocklist.json; every copy of Wavedial reads that list each time it updates its station list and never shows or plays a station on it again, even one a listener saved. A station that leaves the Radio Browser directory is marked removed the same way. You can also edit or remove your entry at radio-browser.info.</p>
+    <h2>Songs and Apple Music</h2>
+    <p>The song now playing is read from the station’s own stream (the title the station sends) and kept in your song history on your Mac. The Apple Music button opens Apple Music’s own search for the song in your browser or the Music app; Wavedial itself sends nothing. If you turn on <strong>Match songs with Apple Music (MusicKit)</strong> in Settings › General (off by default), Wavedial asks Apple Music’s catalog through Apple’s MusicKit for the song’s title and artist, after macOS asks your permission, so it can open the exact song.</p>
+    <h2>Your location (Near Me)</h2>
+    <p>Only when you sort by Near Me does Wavedial ask macOS for your location (a reduced-accuracy position, after macOS asks your permission). It is used on your Mac to measure the distance to stations, kept only while the app is open, and never sent anywhere. Without it, Near Me measures from the middle of your region.</p>
+    <h2>Network</h2>
+    <p>Wavedial is sold directly through Gumroad. Its network requests are the Radio Browser directory and each station’s own stream and logo, described above; the small list of removed stations from fitztoppicks.com; the license check (when you enter a key, then about once a week: Gumroad gets your key, and our license page, licence.fitztoppicks.com, gets a fingerprint of the key, not the key itself, to see whether it was reset; both get the app’s product ID); checks for app updates at fitztoppicks.com; the list of our other Mac apps, downloaded from fitztoppicks.com when you open it (at most once a day; the same file for everyone); and Apple Music’s catalog, only if you turn on Match songs with Apple Music. No analytics.</p>
+    <h2>Updates and license checks</h2>
+    <p>Wavedial, downloaded directly from Gumroad or fitztoppicks.com and signed with Apple’s Developer ID, checks for app updates with Sparkle, a standard open-source updater: about once a day it downloads a small update list (an appcast) from fitztoppicks.com, and it downloads an update from fitztoppicks.com only when one is available and you choose to install it (or have turned on automatic updates).</p>
+    <p>Until you enter a license key, Wavedial contacts neither Gumroad nor our license page. When you enter one, it sends that key and the app’s product ID to Gumroad to verify it, and checks it again about once a week. Gumroad’s answer (including the email address you bought with) is kept with the key in your Mac’s Keychain. With each of those later checks it also asks our license page, licence.fitztoppicks.com, whether the key was reset there (the page is where you free a Mac). That question contains only the app’s product ID and a fingerprint of the key (a one-way SHA-256 code made from it), never the key itself, your name or your email address, and the page doesn’t save it.</p>
+    <p>None of these requests contains anything about your files or how you use the app. As with any web request, the server also sees your internet address and ordinary details such as the app’s name and version, your macOS version and your language.</p>
+    <h2>Purchases</h2>
+    <p>Wavedial is sold directly through Gumroad, which handles payment and sends your receipt and license key; we never see your payment details. What the license check sends is under Updates and license checks above.</p>
+    <h2>Children’s privacy</h2>
+    <p>Because the app collects no personal information from anyone, it does not knowingly collect personal information from children.</p>
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes, the new version will be posted on this page with a new effective date. If the app ever begins collecting data, this policy will be updated before that happens.</p>
+    <h2>Contact</h2>
+    <p>Questions about this policy or the app: <a href="mailto:help@fitztoppicks.com">help@fitztoppicks.com</a>.</p>
+    <footer>© 2026 Kevin Fitzgerald. Mac, macOS, iPhone, iPad and App Store are trademarks of Apple Inc., used here for identification only.</footer>
+  </main>
+</body>
+</html>
