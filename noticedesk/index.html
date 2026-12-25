@@ -41,7 +41,7 @@ footer { margin-top:56px; padding-top:20px; border-top:1px solid var(--stroke); 
     <header>
       <a class="brand" href="./"><img src="icon.png" alt=""><span>NoticeDesk</span></a>
       <h1>Privacy Policy</h1>
-      <p class="meta">Effective December 24, 2026</p>
+      <p class="meta">Effective December 25, 2026</p>
       <nav><a href="./">Privacy Policy</a><a href="support.html">Support</a><a href="../">All apps</a></nav>
     </header>
     <div class="summary"><strong>The short version: NoticeDesk does not collect your data.</strong><p>No accounts, ads, analytics or tracking, and none of your work is sent to us. The license and update checks are described below.</p></div>
@@ -53,7 +53,7 @@ footer { margin-top:56px; padding-top:20px; border-top:1px solid var(--stroke); 
     <ul><li>Your settings: the “prepared by” name for reports, whether dev-only packages are included, and the font folders you added</li><li>Your font license notes and the license files or receipts you attach to them, in NoticeDesk’s folder in Application Support</li><li>Your license key, in your Mac’s Keychain</li></ul>
     <p>Settings are in NoticeDesk’s preferences, font license notes and attached files in NoticeDesk’s folder in Application Support (a copy of an attached file is kept there), and the license key in your Keychain. Scan results are kept in memory while the window is open. Reports, NOTICE files, CSV, JSON and font audits are written only where you choose to save them.</p>
     <h2>Your projects</h2>
-    <p>NoticeDesk only reads: lockfiles, package metadata and license files in the folder you choose, Xcode’s checked-out packages for that project, and a Python environment you point it to. It never writes into a project.</p>
+    <p>NoticeDesk only reads: lockfiles, package metadata and license files in the folder you choose, Xcode’s checked-out packages for that project, a Python environment you point it to, and, for Rust, Go, Gradle and Maven projects, the license details in those tools’ own package folders on your Mac (such as ~/.cargo, the Go module cache, ~/.m2 and Gradle’s cache). It never writes into a project.</p>
     <h2>Your fonts and PDFs</h2>
     <p>The Fonts scan reads the font files installed on your Mac, font folders you add and PDFs you choose, only to show what each font says about its license. It never changes a font or a PDF. If FontWarden was used on this Mac, its font license notes, attached files and font folders are copied into NoticeDesk once, the first time you open Fonts; FontWarden’s own copies are left as they are.</p>
     <h2>Network</h2>

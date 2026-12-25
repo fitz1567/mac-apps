@@ -48,7 +48,7 @@ footer { margin-top:56px; padding-top:20px; border-top:1px solid var(--stroke); 
     <h2>Using KeySieve</h2>
     <details><summary>I found a leaked key. What first?</summary><p>Rotate it: make a new key with the provider and revoke the old one. Removing it from your code or history doesn’t help once it’s been pushed. Then take it out of the code, and, if you choose, remove it from history with git filter-repo (KeySieve shows the commands and the warnings).</p></details>
     <details><summary>Does it need git?</summary><p>Yes, for history. It uses git from Apple’s command line developer tools or Homebrew. Plain folders without git are scanned too.</p></details>
-    <details><summary>Will it find every secret?</summary><p>No tool can promise that. KeySieve uses gitleaks’ 222 rules and reduces risk; it can’t guarantee.</p></details>
+    <details><summary>Will it find every secret?</summary><p>No tool can promise that. KeySieve uses 243 rules, most of them gitleaks’ and some its own, and reduces risk; it can’t guarantee.</p></details>
     <details><summary>How do I hide a false alarm?</summary><p>Click <strong>Ignore…</strong> on the finding: KeySieve shows the exact line and adds it to .gitleaksignore at the top of the repository, which gitleaks reads too.</p></details>
     <h2>KeySieve Pro</h2>
     <details><summary>What’s free, and what does Pro add?</summary><p>Free: one repository, the files on disk, every finding with its fix steps, and the ignore list. Pro adds git history, any number of repositories, the pre-commit hook and PDF and CSV reports. It’s a one-time purchase on Gumroad, with no subscription.</p></details>
